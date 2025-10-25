@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://8nydi5j1d05m"]
+
+[ext_resource type="Script" uid="uid://ljfyd16dcaeb" path="res://map_1.gd" id="1_thia8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ku2vv"]
+
+[node name="map1" type="Area2D"]
+script = ExtResource("1_thia8")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ku2vv")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,51 @@
+[gd_scene load_steps=7 format=3 uid="uid://cr6mfntwq0qo5"]
+
+[ext_resource type="Script" uid="uid://bokcx28k6gyvu" path="res://horse_enemy.gd" id="1_wnu0i"]
+[ext_resource type="Texture2D" uid="uid://bx5757kvdshdl" path="res://horse.png" id="2_wnu0i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dcpgj"]
+size = Vector2(135, 97)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_364np"]
+radius = 319.26477
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wnu0i"]
+size = Vector2(135, 97)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fupcp"]
+size = Vector2(135, 97)
+
+[node name="HorseEnemy" type="CharacterBody2D"]
+script = ExtResource("1_wnu0i")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.28520378, 0.28743058)
+texture = ExtResource("2_wnu0i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-7.5, 3.5)
+shape = SubResource("RectangleShape2D_dcpgj")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_364np")
+
+[node name="HitBox" type="Area2D" parent="." groups=["enemies"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+position = Vector2(-7.5, 3.5)
+shape = SubResource("RectangleShape2D_wnu0i")
+
+[node name="HitEnemy" type="Area2D" parent="." groups=["player"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitEnemy"]
+position = Vector2(-7.5, 3.5)
+shape = SubResource("RectangleShape2D_fupcp")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="area_entered" from="HitBox" to="." method="_on_hit_box_area_entered"]
+[connection signal="area_entered" from="HitEnemy" to="." method="_on_hit_enemy_area_entered"]

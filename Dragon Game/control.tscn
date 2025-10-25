@@ -1,0 +1,62 @@
+[gd_scene load_steps=4 format=3 uid="uid://gbo0rj2oilnq"]
+
+[ext_resource type="Texture2D" uid="uid://c5we15gjfwkb5" path="res://Thiết kế chưa có tên (3).png" id="1_0fbet"]
+[ext_resource type="Script" uid="uid://nxgcrvbfcuw3" path="res://menu.gd" id="1_62e2m"]
+
+[sub_resource type="SystemFont" id="SystemFont_62e2m"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_62e2m")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.9720748, 0.56087816, 0.53101915, 1)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 468.0
+offset_top = 170.0
+offset_right = 666.0
+offset_bottom = 239.0
+theme_override_fonts/font = SubResource("SystemFont_62e2m")
+theme_override_font_sizes/font_size = 50
+text = "You Win"
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 359.0
+offset_right = 979.0
+offset_bottom = 428.0
+theme_override_fonts/font = SubResource("SystemFont_62e2m")
+theme_override_font_sizes/font_size = 50
+text = "Thank you for playing my game. "
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 0
+offset_left = 377.0
+offset_top = 440.0
+offset_right = 789.0
+offset_bottom = 509.0
+theme_override_fonts/font = SubResource("SystemFont_62e2m")
+theme_override_font_sizes/font_size = 50
+text = "Press X to Replay"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(600, 280)
+scale = Vector2(1.5924855, 1.64375)
+texture = ExtResource("1_0fbet")
+hframes = 6
+vframes = 5
+frame = 17

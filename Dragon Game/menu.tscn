@@ -1,0 +1,205 @@
+[gd_scene load_steps=12 format=3 uid="uid://dk6btvw8rp5nb"]
+
+[ext_resource type="Script" uid="uid://nxgcrvbfcuw3" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://cf8wget2o6kwq" path="res://town.png" id="2_l48gv"]
+[ext_resource type="Texture2D" uid="uid://tg3sb38y0yxv" path="res://griffin.png" id="3_ecwwl"]
+[ext_resource type="Texture2D" uid="uid://disfll212p1oa" path="res://Ballista.png" id="4_kk3ma"]
+[ext_resource type="Texture2D" uid="uid://dg20kas7kb5" path="res://warrior - Copy.png" id="5_nrnbx"]
+[ext_resource type="Texture2D" uid="uid://bx5757kvdshdl" path="res://horse.png" id="6_iqepy"]
+[ext_resource type="Texture2D" uid="uid://50ixm7p1t1al" path="res://Thiết kế chưa có tên (attack_1).png" id="7_iqepy"]
+[ext_resource type="Texture2D" uid="uid://be6hfc8hb7vgh" path="res://Thiết kế chưa có tên (6).png" id="8_h1wq0"]
+[ext_resource type="Texture2D" uid="uid://dtk1ppy7x5c46" path="res://Thiết kế chưa có tên (5).png" id="9_dwrpx"]
+[ext_resource type="Texture2D" uid="uid://c5we15gjfwkb5" path="res://Thiết kế chưa có tên (3).png" id="10_g7jxm"]
+
+[sub_resource type="SystemFont" id="SystemFont_l48gv"]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lti8b")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8816435, 0.19837111, 0, 1)
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 81.0
+offset_top = 181.0
+offset_right = 387.0
+offset_bottom = 516.0
+text = "Left, Right: Move
+
+Press Space: Jump
+
+Press 1: Fireballs
+
+Press Q: Attack 1
+
+Press W: Attack 2
+
+Press E: Flying Attack (Only when flying)
+
+Double Space: Fly"
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -346.0
+offset_top = 184.0
+offset_right = -86.0
+offset_bottom = 519.0
+grow_horizontal = 0
+text = "Enemy 1
+
+
+Enemy 2
+
+
+Enemy 3
+
+
+Enemy 4
+
+
+Enemy 5"
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 879.0
+offset_top = 236.0
+offset_right = 931.0
+offset_bottom = 318.0
+texture = ExtResource("2_l48gv")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 869.0
+offset_top = 160.0
+offset_right = 957.0
+offset_bottom = 224.0
+texture = ExtResource("3_ecwwl")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 878.0
+offset_top = 335.0
+offset_right = 964.0
+offset_bottom = 388.0
+texture = ExtResource("4_kk3ma")
+expand_mode = 1
+
+[node name="TextureRect4" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 858.0
+offset_top = 383.0
+offset_right = 944.0
+offset_bottom = 469.0
+texture = ExtResource("5_nrnbx")
+expand_mode = 1
+
+[node name="TextureRect5" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 867.0
+offset_top = 460.0
+offset_right = 983.0
+offset_bottom = 546.0
+texture = ExtResource("6_iqepy")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="."]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -182.0
+offset_top = 114.0
+offset_right = 194.0
+offset_bottom = 273.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("SystemFont_l48gv")
+theme_override_font_sizes/font_size = 35
+text = "Tutorials Gameplay"
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="."]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -187.0
+offset_top = 5.0
+offset_right = 189.0
+offset_bottom = 164.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("SystemFont_l48gv")
+theme_override_font_sizes/font_size = 35
+text = "Dragon Game"
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="."]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -178.0
+offset_top = 550.0
+offset_right = 198.0
+offset_bottom = 709.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("SystemFont_l48gv")
+theme_override_font_sizes/font_size = 30
+text = "Press X To Play"
+horizontal_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(259.00003, 347)
+scale = Vector2(0.64728683, 0.7328767)
+texture = ExtResource("7_iqepy")
+hframes = 5
+frame = 4
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(439, 483)
+scale = Vector2(0.64728683, 0.7328767)
+texture = ExtResource("8_h1wq0")
+hframes = 6
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(278, 497)
+scale = Vector2(0.64728683, 0.7328767)
+texture = ExtResource("9_dwrpx")
+hframes = 6
+frame = 2
+
+[node name="Sprite2D4" type="Sprite2D" parent="."]
+position = Vector2(281.00003, 394)
+scale = Vector2(0.64728683, 0.7328767)
+texture = ExtResource("10_g7jxm")
+hframes = 6
+vframes = 5
+frame = 16
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+position = Vector2(590, 74)
+scale = Vector2(1.1617935, 1.2851881)
+texture = ExtResource("10_g7jxm")
+hframes = 6
+vframes = 5
+frame = 12

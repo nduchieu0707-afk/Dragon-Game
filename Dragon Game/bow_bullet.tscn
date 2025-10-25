@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://bc80hjw3jucf5"]
+
+[ext_resource type="Script" uid="uid://c3vfg40mh2j0w" path="res://bow_bullet.gd" id="1_mxqvy"]
+[ext_resource type="Texture2D" uid="uid://bbki5naii1gfp" path="res://arrow2 - Copy.png" id="2_mxqvy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mxqvy"]
+size = Vector2(45, 4)
+
+[node name="Bow Bullet" type="Area2D" groups=["player"]]
+collision_layer = 1024
+collision_mask = 2048
+script = ExtResource("1_mxqvy")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1.9073486e-06, 0)
+scale = Vector2(0.1484375, 0.14453128)
+texture = ExtResource("2_mxqvy")
+flip_h = true
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+rect = Rect2(-23, -2, 45, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_mxqvy")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenEnabler2D" to="." method="_on_visible_on_screen_enabler_2d_screen_exited"]
